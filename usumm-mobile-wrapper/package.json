@@ -15,7 +15,7 @@
   "devDependencies": {
     "cordova-android": "^14.0.1",
     "cordova-ios": "^8.0.0",
-    "cordova-plugin-inappbrowser": "^6.0.0",
+    "cordova-plugin-inappbrowser": "^6.0.1",
     "cordova-plugin-network-information": "^3.0.0"
   },
   "cordova": {
